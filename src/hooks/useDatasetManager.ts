@@ -17,7 +17,7 @@ const STORAGE_KEY_PREFIX = 'jsonpathx_dataset_';
 
 /**
  * Built-in datasets, served from public/. The 500-car sample loads at startup;
- * the full file (28,488 cars, about 49 MB) is only fetched when it is chosen.
+ * the full file (28,488 cars, about 47 MB) is only fetched when it is chosen.
  */
 interface BuiltinDataset {
   id: string;
@@ -32,8 +32,8 @@ export const SAMPLE_DATASET_ID = 'default';
 export const FULL_DATASET_ID = 'cars-full';
 
 export const BUILTIN_DATASETS: readonly BuiltinDataset[] = [
-  { id: SAMPLE_DATASET_ID, name: 'Cars sample (500 cars)', url: '/cars-sample.json', size: 657_018, itemCount: 500 },
-  { id: FULL_DATASET_ID, name: 'Cars, full dataset (loads on demand)', url: '/cars.json', size: 49_281_639, itemCount: 28_488 },
+  { id: SAMPLE_DATASET_ID, name: 'Cars sample (500 cars)', url: '/cars-sample.json', size: 625_106, itemCount: 500 },
+  { id: FULL_DATASET_ID, name: 'Cars, full dataset (loads on demand)', url: '/cars.json', size: 47_268_862, itemCount: 28_488 },
 ];
 
 function builtinMetadata(builtin: BuiltinDataset, overrides: Partial<DatasetMetadata> = {}): DatasetMetadata {
